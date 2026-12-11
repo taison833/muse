@@ -1,0 +1,62 @@
+# ===== Windows =====
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===== Node / 網頁專案 =====
+node_modules/
+dist/
+build/
+.next/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ===== C# / .NET / Windows 工具 =====
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+TestResults/
+*.exe
+*.dll
+
+# ===== 編輯器 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== 機密、不要上傳 =====
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets.json
+config.local.json
+
+# ===== 暫存 =====
+*.tmp
+*.temp
+.cache/
