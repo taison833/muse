@@ -4,4 +4,4 @@
 
 網頁：https://taison833.github.io/muse/projects/soul-podcast/
 
-音檔檔名：`soul-podcast.mp3`（放在同一個資料夾，網頁即可播放）
+音檔檔名：`我與 Muse 的靈魂對談.mp3`（放在同一個資料夾，網頁即可播放）
