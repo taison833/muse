@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奇幻夢遊</title>
+<meta name="description" content="漫步在 AI 生成的夢幻雪景之中：蘑菇冰雪樹、愛心與羽毛霜雪樹、花朵冰晶凍湖與雲海雪山。">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: "Noto Serif TC", "Songti TC", serif;
+    color: #17324a;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255,255,255,.95), transparent),
+      linear-gradient(180deg, #bfe3f7 0%, #e8f4fc 45%, #ffffff 100%);
+    display: flex; flex-direction: column; align-items: center;
+    padding: 40px 20px 56px;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 7vw, 3.6rem);
+    letter-spacing: .35em; text-indent: .35em;
+    font-weight: 700; text-align: center;
+    text-shadow: 0 2px 18px rgba(255,255,255,.9);
+  }
+  .subtitle {
+    margin-top: 14px; text-align: center; line-height: 1.9;
+    font-size: clamp(.95rem, 3vw, 1.1rem); color: #3d637f;
+  }
+  .card {
+    margin-top: 32px; width: min(420px, 100%);
+    background: rgba(255,255,255,.55);
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 24px; padding: 14px;
+    box-shadow: 0 24px 60px rgba(70,130,175,.28);
+    backdrop-filter: blur(8px);
+  }
+  video { width: 100%; aspect-ratio: 9 / 16; display: block; border-radius: 16px; background: #dceef9; }
+  .stops {
+    margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+    max-width: 640px;
+  }
+  .stops span {
+    background: rgba(255,255,255,.75); border: 1px solid rgba(150,195,225,.6);
+    border-radius: 999px; padding: 7px 16px; font-size: .92rem; color: #2c5878;
+  }
+  footer { margin-top: 36px; font-size: .85rem; color: #7fa3bb; text-align: center; line-height: 1.8; }
+</style>
+</head>
+<body>
+  <h1>奇幻夢遊</h1>
+  <p class="subtitle">這不是人間的景色，是一場雪的夢。<br>紫髮粉衣，漫步走進夢裡。</p>
+
+  <div class="card">
+    <video src="fantasy-dream-walk.mp4" controls playsinline preload="metadata"></video>
+  </div>
+
+  <div class="stops">
+    <span>蘑菇冰雪樹</span>
+    <span>愛心與羽毛霜雪樹</span>
+    <span>花朵冰晶凍湖</span>
+    <span>雲海之上的日出雪山</span>
+  </div>
+
+  <footer>AI 生成影片・直式 15 秒<br>靈感來自一支美得不像真的雪景 Reel</footer>
+</body>
+</html>
