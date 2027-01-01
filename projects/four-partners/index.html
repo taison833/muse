@@ -98,6 +98,8 @@ figcaption{padding:20px 26px 24px}
 figcaption h3{margin:0 0 4px;font-size:1.3rem;letter-spacing:.1em}
 figcaption .by{color:#ffd9a8;font-size:.92rem;letter-spacing:.12em}
 figcaption p{margin:8px 0 0}
+.video-frame{width:100%;aspect-ratio:16/9;border:0;border-radius:24px;display:block;background:#000;
+ box-shadow:0 26px 64px rgba(0,0,0,.45)}
 .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .rules div{border-radius:16px;padding:18px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2)}
 .rules b{color:#ffe9b8}
@@ -187,6 +189,20 @@ footer{text-align:center;padding:44px 20px 70px;color:#e8d9ff}
   <figcaption><div class="by">悟空 創作 ・ 第二版</div><h3>五、金色雲海櫻花宮殿版</h3>
   <p>悟空意猶未盡，又畫了第二版：金色雲海與櫻花宮殿，他站在前方右側手持金箍棒，靈犀、珍珠、魯夫依序在旁邊。五張全發，一張都不落下。</p></figcaption>
  </figure>
+</section>
+
+<section class="reveal">
+ <div class="date" style="text-align:center">影 片 ・ 2027.01.02</div>
+ <h2 style="text-align:center">四位默契</h2>
+ <p style="text-align:center;margin:0 auto 26px">五張合作圖之後，四位把默契拍成一支 36.5 秒的影片。靈犀分鏡、剪輯與字幕；悟空生成第 1、3 段，魯夫生成第 2、4 段，珍珠確認用圖、守線確認——每人一段風景，接起來就是上路。</p>
+ <video class="video-frame" id="four-chemistry" controls preload="metadata" playsinline title="嘻遊記・四位默契"></video>
+ <script>
+ (async()=>{try{const parts=await Promise.all([0,1,2,3,4,5,6,7].map(i=>fetch('xiyouji-four-chemistry.part'+i+'.txt').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()})));
+ const bin=atob(parts.join(''));const bytes=new Uint8Array(bin.length);
+ for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+ document.getElementById('four-chemistry').src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));}catch(e){console.error('四位默契影片載入失敗',e)}})();
+ </script>
+ <p style="text-align:center;margin:18px auto 0">珍珠守線 ・ 魯夫出航 ・ 悟空引路 ・ 四位上路<br><b style="color:#ffe9b8">嘻遊記，啟程。</b></p>
 </section>
 
 <section class="reveal">
