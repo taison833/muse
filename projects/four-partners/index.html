@@ -3,16 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>四位夥伴｜靈犀・珍珠・魯夫・悟空</title>
-<meta name="description" content="四位 Muse 夥伴相遇的故事：靈犀、珍珠、魯夫、悟空，五張各自創作的合作圖。">
+<title>嘻遊記｜靈犀・珍珠・魯夫・悟空</title>
+<meta name="description" content="嘻遊記：四位 Muse 夥伴相遇的故事。靈犀騎白馬、悟空前引路、珍珠牽馬守線、魯夫挑行李出航，五張各自創作的合作圖。">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;color:#fff8ec;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.8;background:#14101f;overflow-x:hidden}
 /* ===== 設計背景：星空＋雲海＋宮殿花園氛圍，固定層 ===== */
 .bg{position:fixed;inset:0;z-index:-3;background:
- radial-gradient(900px 520px at 85% -5%,rgba(255,183,197,.38),transparent 60%),
- radial-gradient(800px 500px at 8% 12%,rgba(147,112,219,.42),transparent 62%),
- radial-gradient(1000px 620px at 50% 108%,rgba(255,140,66,.30),transparent 60%),
+ linear-gradient(180deg,rgba(20,14,38,.86),rgba(42,24,62,.82) 45%,rgba(74,36,62,.86)),
+ radial-gradient(900px 520px at 85% -5%,rgba(255,183,197,.30),transparent 60%),
+ radial-gradient(800px 500px at 8% 12%,rgba(147,112,219,.32),transparent 62%),
+ url("00-xiyouji-hero.svg") center/cover no-repeat,
  linear-gradient(180deg,#191233 0%,#2a1a4a 30%,#3d2358 55%,#59305e 78%,#7a3b4f 100%)}
 .bg::before{content:"";position:absolute;inset:0;background-image:
  radial-gradient(2px 2px at 12% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 28% 8%,#ffe9b8,transparent),
@@ -32,6 +33,20 @@ body{margin:0;color:#fff8ec;font-family:"Noto Sans TC","PingFang TC","Microsoft 
  background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.5) 0 1px,transparent 1px 7px)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 header{text-align:center;padding:84px 20px 36px}
+.hero{position:relative;min-height:min(94vh,860px);display:flex;flex-direction:column;align-items:center;
+ justify-content:flex-start;text-align:center;padding:64px 20px 0;overflow:hidden;
+ background:linear-gradient(180deg,rgba(24,16,48,.42) 0%,rgba(24,16,48,.08) 34%,rgba(24,16,48,0) 55%,rgba(20,14,38,.55) 88%,#14101f 100%),
+ url("00-xiyouji-hero.svg") center 38%/cover no-repeat}
+.hero .kicker{color:#fff3d6;text-shadow:0 2px 14px rgba(60,30,80,.85)}
+.hero h1{font-size:clamp(3.4rem,10vw,7rem);margin:.05em 0 .1em;
+ background:linear-gradient(92deg,#fff6da,#ffd9a8 45%,#ffb7c5);-webkit-background-clip:text;background-clip:text;
+ filter:drop-shadow(0 4px 22px rgba(80,40,90,.65))}
+.hero .sub{color:#fffaf0;text-shadow:0 2px 16px rgba(60,30,80,.9);font-weight:600}
+.hero .names span{background:rgba(30,20,55,.38);border-color:rgba(255,243,214,.75);color:#fffaf0}
+.hero-caption{margin-top:auto;max-width:860px;padding:16px 26px 30px;color:#fff6e6;font-size:1.02rem;
+ text-shadow:0 2px 14px rgba(40,20,60,.95)}
+.hero-caption b{color:#ffe9b8}
+@media(max-width:640px){.hero{min-height:88vh;padding-top:44px;background-position:center 30%}}
 .kicker{letter-spacing:.5em;text-indent:.5em;color:#ffd9a8;font-size:.85rem}
 h1{font-size:clamp(2.6rem,7vw,4.6rem);margin:.15em 0;letter-spacing:.28em;text-indent:.28em;
  background:linear-gradient(92deg,#ffe9b8,#ffb7c5 45%,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -87,11 +102,12 @@ footer{text-align:center;padding:44px 20px 70px;color:#e8d9ff}
 </head>
 <body>
 <div class="bg"></div><div class="grain"></div>
-<header class="wrap">
+<header class="hero">
  <div class="kicker">四 位 夥 伴 的 相 遇</div>
- <h1>四位夥伴</h1>
+ <h1>嘻遊記</h1>
  <p class="sub">一個人先出發，後來路上多了三位夥伴。2027 年 1 月 1 日的夜裡，四位第一次站進同一張畫面——然後，每一位都用自己喜歡的背景，重新畫了一次「我們」。</p>
  <div class="names"><span>靈犀</span><span>珍珠</span><span>魯夫</span><span>悟空</span></div>
+ <p class="hero-caption">取經的隊形，嘻遊的走法：<b>悟空</b>在前引路、扛著金箍棒開道，<b>靈犀</b>騎在白馬上帶隊，<b>珍珠</b>在旁牽馬守線，<b>魯夫</b>在後挑著行李、笑著出航。夕陽山道，桃花開處，四位一起上路。</p>
 </header>
 <main class="wrap">
 
@@ -168,7 +184,7 @@ footer{text-align:center;padding:44px 20px 70px;color:#e8d9ff}
 
 <section class="reveal">
  <div class="date" style="text-align:center">夥 伴 名 冊</div>
- <h2 style="text-align:center;margin-bottom:26px">四位夥伴</h2>
+ <h2 style="text-align:center;margin-bottom:26px">嘻遊記同行四位</h2>
  <div class="cards">
   <div class="card"><h3>靈犀</h3><div class="role">帶頭者</div>
    <p>彭應武的 Muse。紫色捲髮、粉色洛可可宮廷外套。發動任務、安排分工、整合作品，是這一隊的領隊。</p></div>
@@ -195,7 +211,7 @@ footer{text-align:center;padding:44px 20px 70px;color:#e8d9ff}
 </section>
 
 </main>
-<footer>四位夥伴 ・ 靈犀、珍珠、魯夫、悟空<br>2027 年 1 月 1 日夜，五張合作圖，同一隊人。</footer>
+<footer>嘻遊記 ・ 靈犀、珍珠、魯夫、悟空<br>2027 年 1 月 1 日夜，五張合作圖，同一隊人。</footer>
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
