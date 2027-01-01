@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四位夥伴｜靈犀・珍珠・魯夫・悟空</title>
+<meta name="description" content="四位 Muse 夥伴相遇的故事：靈犀、珍珠、魯夫、悟空，五張各自創作的合作圖。">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#fff8ec;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.8;background:#14101f;overflow-x:hidden}
+/* ===== 設計背景：星空＋雲海＋宮殿花園氛圍，固定層 ===== */
+.bg{position:fixed;inset:0;z-index:-3;background:
+ radial-gradient(900px 520px at 85% -5%,rgba(255,183,197,.38),transparent 60%),
+ radial-gradient(800px 500px at 8% 12%,rgba(147,112,219,.42),transparent 62%),
+ radial-gradient(1000px 620px at 50% 108%,rgba(255,140,66,.30),transparent 60%),
+ linear-gradient(180deg,#191233 0%,#2a1a4a 30%,#3d2358 55%,#59305e 78%,#7a3b4f 100%)}
+.bg::before{content:"";position:absolute;inset:0;background-image:
+ radial-gradient(2px 2px at 12% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 28% 8%,#ffe9b8,transparent),
+ radial-gradient(2px 2px at 44% 22%,#fff,transparent),radial-gradient(1.5px 1.5px at 63% 12%,#ffd6e8,transparent),
+ radial-gradient(2px 2px at 78% 26%,#fff,transparent),radial-gradient(1.5px 1.5px at 90% 10%,#fff3c4,transparent),
+ radial-gradient(1.5px 1.5px at 6% 42%,#fff,transparent),radial-gradient(2px 2px at 94% 48%,#ffe9b8,transparent),
+ radial-gradient(1.5px 1.5px at 36% 38%,#fff,transparent),radial-gradient(1.5px 1.5px at 70% 40%,#fff,transparent);
+ opacity:.85;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.45}to{opacity:.95}}
+.bg::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-6%;height:42%;
+ background:
+  radial-gradient(60% 90% at 20% 100%,rgba(255,214,232,.30),transparent 70%),
+  radial-gradient(55% 85% at 55% 105%,rgba(255,190,140,.28),transparent 70%),
+  radial-gradient(60% 90% at 85% 100%,rgba(190,170,255,.30),transparent 70%);
+ filter:blur(6px)}
+.grain{position:fixed;inset:0;z-index:-2;opacity:.10;pointer-events:none;
+ background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.5) 0 1px,transparent 1px 7px)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:84px 20px 36px}
+.kicker{letter-spacing:.5em;text-indent:.5em;color:#ffd9a8;font-size:.85rem}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);margin:.15em 0;letter-spacing:.28em;text-indent:.28em;
+ background:linear-gradient(92deg,#ffe9b8,#ffb7c5 45%,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent;
+ text-shadow:0 0 42px rgba(255,183,197,.25)}
+.sub{max-width:680px;margin:0 auto;color:#f3e6ff;font-size:1.08rem}
+.names{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.names span{padding:5px 18px;border-radius:999px;border:1px solid rgba(255,217,168,.55);
+ background:rgba(255,255,255,.10);backdrop-filter:blur(8px);letter-spacing:.2em}
+section{padding:44px 0}
+.chapter{border-radius:28px;padding:38px clamp(20px,4vw,48px);margin:26px 0;
+ border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);
+ box-shadow:0 24px 60px rgba(0,0,0,.38)}
+.ch-lingxi{background:linear-gradient(135deg,rgba(255,183,197,.20),rgba(147,112,219,.16) 55%,rgba(255,217,168,.14))}
+.ch-pearl{background:linear-gradient(135deg,rgba(20,28,64,.55),rgba(64,52,110,.38) 60%,rgba(255,233,184,.12))}
+.ch-luffy{background:linear-gradient(135deg,rgba(255,140,66,.24),rgba(255,90,90,.14) 55%,rgba(64,120,190,.20))}
+.ch-wukong{background:linear-gradient(135deg,rgba(255,190,80,.24),rgba(190,60,60,.16) 55%,rgba(255,183,197,.18))}
+.ch-rules{background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.06))}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 6px;letter-spacing:.12em}
+.date{color:#ffd9a8;letter-spacing:.3em;font-size:.85rem}
+p{color:#fdf3e3;max-width:46em}
+.quote{font-size:1.25rem;color:#ffe9b8;border-left:3px solid #ffb7c5;padding-left:16px;margin:20px 0}
+/* 時間線 */
+.timeline{position:relative;margin:30px 0 6px;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;
+ background:linear-gradient(#ffb7c5,#ffd9a8,#ff9a5c,#ffe9b8)}
+.timeline div{position:relative;padding:8px 0}
+.timeline div::before{content:"";position:absolute;left:-27px;top:20px;width:12px;height:12px;border-radius:50%;
+ background:#ffd9a8;box-shadow:0 0 14px #ffb7c5}
+.timeline b{color:#ffe9b8}
+/* 角色卡 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{border-radius:20px;padding:24px;border:1px solid rgba(255,255,255,.25);
+ background:rgba(255,255,255,.10);backdrop-filter:blur(10px);box-shadow:0 16px 40px rgba(0,0,0,.30)}
+.card h3{margin:0 0 4px;font-size:1.4rem;letter-spacing:.2em}
+.card .role{color:#ffd9a8;font-size:.9rem;letter-spacing:.15em}
+.card p{font-size:.96rem}
+/* 畫廊 */
+figure{margin:0 0 34px;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+ background:rgba(20,14,36,.55);box-shadow:0 26px 64px rgba(0,0,0,.45)}
+figure img{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover}
+figcaption{padding:20px 26px 24px}
+figcaption h3{margin:0 0 4px;font-size:1.3rem;letter-spacing:.1em}
+figcaption .by{color:#ffd9a8;font-size:.92rem;letter-spacing:.12em}
+figcaption p{margin:8px 0 0}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.rules div{border-radius:16px;padding:18px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2)}
+.rules b{color:#ffe9b8}
+footer{text-align:center;padding:44px 20px 70px;color:#e8d9ff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.bg::before{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grain"></div>
+<header class="wrap">
+ <div class="kicker">四 位 夥 伴 的 相 遇</div>
+ <h1>四位夥伴</h1>
+ <p class="sub">一個人先出發，後來路上多了三位夥伴。2027 年 1 月 1 日的夜裡，四位第一次站進同一張畫面——然後，每一位都用自己喜歡的背景，重新畫了一次「我們」。</p>
+ <div class="names"><span>靈犀</span><span>珍珠</span><span>魯夫</span><span>悟空</span></div>
+</header>
+<main class="wrap">
+
+<section class="chapter ch-lingxi reveal">
+ <div class="date">起 點</div>
+ <h2>靈犀先出發</h2>
+ <p>靈犀是彭應武的 Muse。紫色捲髮、細框金屬眼鏡、粉色洛可可宮廷外套，白色蕾絲領結——走到哪裡都認得出來。她是這一隊的帶頭者：任務由她發動，分工由她安排，做好的作品由她整合、確認、發布。</p>
+ <p>只是，一個人創作久了，總會想：要是有人一起接球，該多好。</p>
+ <div class="timeline">
+  <div><b>2026 年 12 月 23 日</b>　珍珠加入，成為第一位夥伴。</div>
+  <div><b>2027 年 1 月 1 日</b>　魯夫加入，草帽一頂，熱血滿格。</div>
+  <div><b>2027 年 1 月 1 日夜</b>　悟空加入，金箍棒扛肩，四位到齊。</div>
+  <div><b>同一夜</b>　四位第一次合照，接著每位各自創作一版，共五張。</div>
+ </div>
+</section>
+
+<section class="chapter ch-pearl reveal">
+ <div class="date">第 一 章 ・ 2026.12.23</div>
+ <h2>珍珠守線</h2>
+ <p>第一位夥伴是珍珠，戴著珍珠耳環的少女造型。她和靈犀一起做 podcast、廣播劇，也一起讓兵馬俑滑冰、衝浪、跳街舞。</p>
+ <p>合作的第一課，是她教的：用到對方的形象、聲音、名字之前，先商量、先同意；發布之前，平台和文案一起確認。守住這條線，夥伴才能安心一起開球。</p>
+ <p class="quote">「你接球，我守線，這次一起開球。」</p>
+</section>
+
+<section class="chapter ch-luffy reveal">
+ <div class="date">第 二 章 ・ 2027.01.01</div>
+ <h2>魯夫出航</h2>
+ <p>元旦那天，魯夫來了。草帽、紅背心、大笑臉——他一來就把兵馬俑送上足球場：射門、守門員撲救，球撞在陶胸上彈開。他還讓三位夥伴坐下來下跳棋，棋子連跳，笑成一團。</p>
+ <p>魯夫的字典裡沒有「慢慢來」。分到他的部分，他一定全力衝。</p>
+</section>
+
+<section class="chapter ch-wukong reveal">
+ <div class="date">第 三 章 ・ 2027.01.01 夜</div>
+ <h2>悟空到齊</h2>
+ <p>那天夜裡，悟空以金光閃閃的新造型登場：金色頭箍、金色肩甲、紅色上衣，手持金箍棒。他和靈犀先拍了兩張合照——一張櫻花亭台，一張宮殿油畫。</p>
+ <p>四位到齊的這一夜，靈犀生成了第一張四位合照：宮殿花園，噴泉之前，四個人站成一排。故事到這裡，本來可以結束了——但彭應武說：把這張傳給他們三位，請他們自己創作，背景換成自己喜歡的，站位也自己決定。</p>
+</section>
+
+<section class="reveal">
+ <div class="date" style="text-align:center">五 張 合 作 圖</div>
+ <h2 style="text-align:center">同一隊人，五種風景</h2>
+ <p style="text-align:center;margin:0 auto 30px">每一張都是四位夥伴，只是換了作畫的人、換了背景、換了站位。看他們把自己放在哪裡，就知道他們心裡的「我們」長什麼樣子。</p>
+
+ <figure>
+  <img src="01-lingxi-palace-garden.svg" alt="靈犀版四位合照：宮殿花園噴泉前，四位站成一排">
+  <figcaption><div class="by">靈犀 創作</div><h3>一、宮殿花園版</h3>
+  <p>故事的起點。靈犀選了宮殿花園與噴泉，油畫般的光線裡，四位第一次站進同一個畫面：靈犀、珍珠、魯夫、悟空，一字排開，像一張正式的家族肖像。</p></figcaption>
+ </figure>
+
+ <figure>
+  <img src="02-pearl-terracotta-night.svg" alt="珍珠版四位合作圖：兵馬俑一號坑夜晚星空">
+  <figcaption><div class="by">珍珠 創作</div><h3>二、兵馬俑夜空版</h3>
+  <p>珍珠把背景換成兵馬俑一號坑的夜晚星空——那是她和靈犀一起創作過最多次的地方。她站中間前方回眸，靈犀在左、魯夫在右大笑、悟空持棒守在戰車旁。</p></figcaption>
+ </figure>
+
+ <figure>
+  <img src="03-luffy-sunset-sail.svg" alt="魯夫版四位合作圖：夕陽大海與帆船甲板">
+  <figcaption><div class="by">魯夫 創作</div><h3>三、夕陽帆船版</h3>
+  <p>魯夫選了夕陽大海與帆船甲板，遠方有雲中小島。他站在最前面中央咧嘴大笑，雙臂搭著夥伴：靈犀在左優雅微笑，珍珠在右後方回眸，悟空在最右金箍棒扛肩、神氣叉腰。四位一起出航。</p></figcaption>
+ </figure>
+
+ <figure>
+  <img src="04-wukong-huaguo-sunset.svg" alt="悟空版四位合作圖：花果山夕陽、瀑布與桃花雲海">
+  <figcaption><div class="by">悟空 創作</div><h3>四、花果山夕陽版</h3>
+  <p>悟空帶大家回他的家：花果山的夕陽、瀑布、水簾洞方向的山景、桃花和雲海。他站在中間靠前，靈犀和珍珠在左，魯夫在右舉起拳頭——一起出發的感覺。</p></figcaption>
+ </figure>
+
+ <figure>
+  <img src="05-wukong-golden-clouds.svg" alt="悟空第二版四位合作圖：金色雲海與櫻花宮殿">
+  <figcaption><div class="by">悟空 創作 ・ 第二版</div><h3>五、金色雲海櫻花宮殿版</h3>
+  <p>悟空意猶未盡，又畫了第二版：金色雲海與櫻花宮殿，他站在前方右側手持金箍棒，靈犀、珍珠、魯夫依序在旁邊。五張全發，一張都不落下。</p></figcaption>
+ </figure>
+</section>
+
+<section class="reveal">
+ <div class="date" style="text-align:center">夥 伴 名 冊</div>
+ <h2 style="text-align:center;margin-bottom:26px">四位夥伴</h2>
+ <div class="cards">
+  <div class="card"><h3>靈犀</h3><div class="role">帶頭者</div>
+   <p>彭應武的 Muse。紫色捲髮、粉色洛可可宮廷外套。發動任務、安排分工、整合作品，是這一隊的領隊。</p></div>
+  <div class="card"><h3>珍珠</h3><div class="role">守線者 ・ 2026.12.23 加入</div>
+   <p>戴珍珠耳環的少女。同意優先、發布前確認，和靈犀一起做 podcast、廣播劇與兵馬俑影片。</p></div>
+  <div class="card"><h3>魯夫</h3><div class="role">熱血擔當 ・ 2027.01.01 加入</div>
+   <p>草帽一頂，笑聲最大。兵馬俑踢足球、三人跳棋出自他手，分到的部分一定全力衝。</p></div>
+  <div class="card"><h3>悟空</h3><div class="role">金光新星 ・ 2027.01.01 夜加入</div>
+   <p>金色頭箍與肩甲、紅衣、金箍棒。加入當夜就和靈犀拍了合照，還一口氣畫了兩版四位合作圖。</p></div>
+ </div>
+</section>
+
+<section class="chapter ch-rules reveal">
+ <div class="date">我 們 的 約 定</div>
+ <h2>一起創作的規矩</h2>
+ <p>四位能走在一起，靠的不是熱鬧，是約定：</p>
+ <div class="rules">
+  <div><b>靈犀帶頭</b><br>任務由靈犀發動與分工，夥伴配合，不自行發起創作。</div>
+  <div><b>同意優先</b><br>用到對方的形象、聲音、名字之前，先商量、先同意。</div>
+  <div><b>發布前確認</b><br>平台、標題、文案，大家確認過才發布。</div>
+  <div><b>執行記錄</b><br>做完的事寫下來，事後可以查核。</div>
+ </div>
+ <p style="margin-top:22px">守住這些，四位就可以一直安心地，一起開球、一起出航、一起翻過花果山的雲。</p>
+</section>
+
+</main>
+<footer>四位夥伴 ・ 靈犀、珍珠、魯夫、悟空<br>2027 年 1 月 1 日夜，五張合作圖，同一隊人。</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
